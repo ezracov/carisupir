@@ -52,7 +52,7 @@
 {"group" : "SK", "name": "RIZAL", "id": "051"},
 {"group" : "IGP", "name": "SADUY", "id": "052"},
 {"group" : "JRC", "name": "TYO", "id": "053"},
-{"group" : "MURSID AMANAH", "name": "MIMIN", "id": "054"},
+{"group" : "MURSID AMANAH", "name": "MUMIN", "id": "054"},
 {"group" : "BDC", "name": "DEDE ACIL", "id": "055"},
 {"group" : "FREELANCE", "name": "JENAL ABIDIN JKT", "id": "056"},
 {"group" : "SK", "name": "AMIR", "id": "057"},
@@ -971,7 +971,6 @@
 {"group" : "BDHAZ", "name": "AMA", "id": "973"},
 {"group" : "FAMILY ", "name": "ASEP HAMZAH", "id": "974"},
 {"group" : "FREELANCE", "name": "ADE", "id": "975"},
-{"group" : "BATAVIA", "name": "P IMAM", "id": "976"},
 {"group" : "JOGLO", "name": "HASAN JAIDI", "id": "977"},
 {"group" : "WRC", "name": "DADAN", "id": "978"},
 {"group" : "JABAL AHDAR", "name": "ADE LUKMAN", "id": "979"},
@@ -1195,7 +1194,7 @@
 {"group" : "FAMILY PONCORAN", "name": "BOANG", "id": "1197"},
 {"group" : "ALFATHAN", "name": "SIDIK PERMANA", "id": "1198"},
 {"group" : "MURSID AMANH", "name": "NAJIB", "id": "1199"},
-{"group" : "FREELANCE", "name": "PA DEDI", "id": "1200"},
+{"group" : "FREELANCE", "name": "PA DEDI ROSADI", "id": "1200"},
 {"group" : "JDC", "name": "ANGGA", "id": "1201"},
 {"group" : "SK", "name": "KEBEL", "id": "1202"},
 {"group" : "ALAKEFEK", "name": "IYAN MULYANA", "id": "1203"},
@@ -1385,6 +1384,10 @@
 {"group" : "ARAHIM", "name": "P RAHMAT", "id": "1386"},
 {"group" : "PPGC", "name": "UJANG JAJAT", "id": "1388"},
 {"group" : "KPCP REBORN", "name": "UMAR", "id": "1390"},
-{"group" : "BEDOG LOCOT", "name": "SADUL", "id": "1389"}
+{"group" : "BEDOG LOCOT", "name": "SADUL", "id": "1389"},
+{"group" : "OASIS", "name": "NURDIN", "id": "1391"},
+{"group" : "MS", "name": "ZUBAIR UMAR", "id": "1392"},
+{"group" : "ARAHIM", "name": "NURJEN", "id": "1394"},
+{"group" : "FREELANCE", "name": "GANDI", "id": "1393"}
 ]
 
