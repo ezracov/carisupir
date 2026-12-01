@@ -115,7 +115,7 @@
 {"group" : "PIONEER", "name": "SANDI", "id": "114"},
 {"group" : "WDS", "name": "IRWAN SALEH", "id": "115"},
 {"group" : "EXIST", "name": "JAMAL", "id": "116"},
-{"group" : "MS", "name": "JAMIL ex PPGC", "id": "117"},
+{"group" : "MS", "name": "JAMIL", "id": "117"},
 {"group" : "BDHAZ", "name": "ASUN", "id": "118"},
 {"group" : "BET ASPUR", "name": "MUMU", "id": "119"},
 {"group" : "ANAZMA", "name": "AYI SAEPUDIN", "id": "120"},
@@ -674,7 +674,7 @@
 {"group" : "CRC 2", "name": "JAENUDIN", "id": "675"},
 {"group" : "KGWM", "name": "DASEP", "id": "676"},
 {"group" : "JKT", "name": "WAWAN", "id": "677"},
-{"group" : "TRIPLE S", "name": "ADAM", "id": "678"},
+{"group" : "JRC", "name": "ADAM", "id": "678"},
 {"group" : "ALFARUQ", "name": "SUHENDI", "id": "679"},
 {"group" : "EXIST", "name": "HERMAN", "id": "680"},
 {"group" : "RANTAU", "name": "DUDI", "id": "681"},
@@ -1365,7 +1365,7 @@
 {"group" : "JKT", "name": "ANDI", "id": "1369"},
 {"group" : "STT", "name": "WAHID", "id": "1370"},
 {"group" : "DESTROY", "name": "DASEP", "id": "1371"},
-{"group" : "SAMPAY", "name": "AYI", "id": "1372"},
+{"group" : "AL AMIN", "name": "AYI", "id": "1372"},
 {"group" : "ALAKEFEK", "name": "GIYANTO", "id": "1373"},
 {"group" : "NON MEMBER", "name": "NON MEMBER", "id": "NON MEMBER"},
 {"group" : "SB35", "name": "H RAHMAT", "id": "1376"},
@@ -1388,6 +1388,8 @@
 {"group" : "OASIS", "name": "NURDIN", "id": "1391"},
 {"group" : "MS", "name": "ZUBAIR UMAR", "id": "1392"},
 {"group" : "ARAHIM", "name": "NURJEN", "id": "1394"},
-{"group" : "FREELANCE", "name": "GANDI", "id": "1393"}
+{"group" : "FREELANCE", "name": "GANDI", "id": "1393"},
+{"group" : "SAMPAY", "name": "BOIM", "id": "1395"},
+{"group" : "CRC2", "name": "FERDIN", "id": "1396"}
 ]
 
