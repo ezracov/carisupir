@@ -964,7 +964,7 @@
 {"group" : "AMANAH HOLIDAY", "name": "IYAN", "id": "966"},
 {"group" : "SDS", "name": "IYAN", "id": "967"},
 {"group" : "ALATUL", "name": "NAJI", "id": "968"},
-{"group" : "CV KARISMA", "name": "DADANG", "id": "969"},
+{"group" : "ALAKEFEK", "name": "DADANG", "id": "969"},
 {"group" : "JDC", "name": "USEP", "id": "970"},
 {"group" : "BBS", "name": "ABU ROMLI", "id": "971"},
 {"group" : "BBS", "name": "DEKA", "id": "972"},
@@ -1412,6 +1412,8 @@
 {"group" : "ZEN", "name": "P MUHAMAD", "id": "1419"},
 {"group" : "JKT", "name": "MAS ARIF", "id": "1418"},
 {"group" : "ARAHIM", "name": "AMAR", "id": "1417"},
-{"group" : "OASIS", "name": "DANI", "id": "1416"}
+{"group" : "OASIS", "name": "DANI", "id": "1416"},
+{"group" : "IPPA", "name": "NURBAETI", "id": "1421"},
+{"group" : "SAVANA", "name": "M BASIR", "id": "1420"}
 ]
 
