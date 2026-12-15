@@ -107,7 +107,7 @@
 {"group" : "KB", "name": "H OBENG", "id": "106"},
 {"group" : "ALFARUQ", "name": "ASEP JANDAN", "id": "107"},
 {"group" : "GSPP", "name": "ASEP LUKMAN", "id": "108"},
-{"group" : "JRC", "name": "YUDA", "id": "109"},
+{"group" : "JRC", "name": "AKRAMA YUDA", "id": "109"},
 {"group" : "JRC", "name": "H DASENG", "id": "110"},
 {"group" : "EXIST", "name": "BLEK", "id": "111"},
 {"group" : "FAMILY PONCORAN", "name": "ALI", "id": "112"},
@@ -832,7 +832,7 @@
 {"group" : "ALAKEFEK", "name": "ABUDIN", "id": "833"},
 {"group" : "SEKTOR C", "name": "H ANDI", "id": "834"},
 {"group" : "JKT", "name": "DAMIRI", "id": "835"},
-{"group" : "FAMILY ROMI", "name": "MUNIR", "id": "836"},
+{"group" : "FAMILY", "name": "MUNIR ROMI", "id": "836"},
 {"group" : "STT", "name": "EDI", "id": "837"},
 {"group" : "BMG", "name": "DAHONG", "id": "838"},
 {"group" : "ALAKEFEK", "name": "AEF", "id": "839"},
@@ -1037,7 +1037,7 @@
 {"group" : "FATNER FAMILY", "name": "WENDI", "id": "1040"},
 {"group" : "FAMILY", "name": "RUSDI", "id": "1041"},
 {"group" : "DESTROY", "name": "AYI SADUNG", "id": "1042"},
-{"group" : "KB", "name": "DADI", "id": "1043"},
+{"group" : "AMANAH HOLIDAY", "name": "DADI KB", "id": "1043"},
 {"group" : "FAMILY PONCORAN", "name": "IRFAN", "id": "1044"},
 {"group" : "JKT", "name": "UCOK", "id": "1045"},
 {"group" : "SAVANA", "name": "YADI KACAMATA", "id": "1046"},
@@ -1417,6 +1417,9 @@
 {"group" : "SAVANA", "name": "M BASIR", "id": "1420"},
 {"group" : "SGA", "name": "SANUT", "id": "1422"},
 {"group" : "WDS", "name": "RULI", "id": "1423"},
-{"group" : "CBS", "name": "ALFI AZIS", "id": "1424"}
+{"group" : "CBS", "name": "ALFI AZIS", "id": "1424"},
+{"group" : "BOGOR", "name": "PUAD", "id": "1425"},
+{"group" : "PESONA ALAM", "name": "INDRA CEMARA", "id": "1426"},
+{"group" : "SB35", "name": "AGUS SURYANA", "id": "1427"}
 ]
 
